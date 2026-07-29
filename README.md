@@ -1,4 +1,4 @@
-# ELection-Management-System
+# Election-Management-System
 
 A desktop-based election system built using Python (Tkinter) and MySQL, supporting multiple voting methods. This project simulates a real-world voting environment with admin control and voter authentication.
 
